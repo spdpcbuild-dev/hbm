@@ -47,7 +47,7 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 💡 Off-site copy of Borg repositories (second machine or external disk)
 - 💡 Immutable (WORM) copy: append-only Borg repository on a separate machine or S3 with Object Lock — retention handled by a trusted machine
 - 💡 More application-aware database backups (PostgreSQL, MariaDB dumps)
-- 💡 arm64 image (e.g. Raspberry Pi) — only once there is hardware to test it on
+- 💡 arm64 image — only once there is hardware to test it on
 - 💡 **2.0:** Disaster Recovery — rebuilding a host from backups
 
 Have an idea? [Open an issue](../../issues/new/choose).

@@ -47,7 +47,7 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - 💡 Kopia repozytoriów Borg poza głównym serwerem (druga maszyna albo dysk zewnętrzny)
 - 💡 Kopia niezmienialna (WORM): repozytorium Borg w trybie append-only na osobnej maszynie albo S3 z Object Lock — retencją zajmuje się zaufana maszyna
 - 💡 Więcej kopii baz danych świadomych aplikacji (zrzuty PostgreSQL, MariaDB)
-- 💡 Obraz arm64 (np. Raspberry Pi) — dopiero gdy będzie sprzęt do testów
+- 💡 Obraz arm64 — dopiero gdy będzie sprzęt do testów
 - 💡 **2.0:** Disaster Recovery — odbudowa hosta z kopii
 
 Masz pomysł? [Załóż zgłoszenie](../../issues/new/choose).
