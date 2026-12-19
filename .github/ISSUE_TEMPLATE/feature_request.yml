@@ -1,0 +1,20 @@
+name: Idea / feature request
+description: Suggest a feature or share how you would use HBM in your homelab
+labels: ["idea"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to achieve?
+      description: Describe the problem or the use case, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could HBM help?
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your homelab (optional)
+      description: Number of hosts, OS, Docker/Compose, where backups are stored. Do not paste passwords, keys or tokens.

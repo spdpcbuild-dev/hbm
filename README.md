@@ -1,0 +1,53 @@
+# HomeLab Backup Manager (HBM)
+
+**A web panel that runs, schedules, verifies and restores BorgBackup and LuckyBackup backups across your homelab — including the containers you run.**
+
+🇵🇱 [Wersja polska](README.pl.md) · 🗺️ [Roadmap](ROADMAP.md) · ☕ [Buy me a coffee](https://buymeacoffee.com/spdpc)
+
+> **Status: in active development, not yet released.** The code is developed in a private repository and tested daily on the author's own homelab (two hosts, x86_64 and arm64). This repository will receive the first public, installable release — the target is **Q1 2027**. Until then it holds the project goals, the roadmap and the place for your feedback.
+
+---
+
+## Why
+
+Backups in a homelab usually end up as a pile of shell scripts and cron jobs: hard to see whether last night's run worked, harder to restore one application without breaking another. HBM puts all of it behind one panel — with the backup and the restore of each application treated as one pair, tested together.
+
+## What already works
+
+Built since mid-November 2026, running in production on the author's homelab:
+
+- **Full backup coverage with BorgBackup** — whole system, home folders and container applications, plus LuckyBackup sync jobs. Run on demand or on schedules managed in the panel.
+- **Container application detection** — a new Docker / Compose application appears in the panel automatically; one click gives it a protection profile: a backup mechanism paired with the matching restore mechanism.
+- **Restore from the GUI** — pick an archive, preview it, restore one application. A safety backup of the current state is made first, and the restore can be rolled back.
+- **Retention** with a dry run before anything is pruned.
+- **Repository health** — Borg repository verification, detection of interrupted transactions and stale locks, with guided repair.
+- **Readable failures** — the exact cause of a failed job (Borg and engine output) in the job details; alerts for failed nightly backups and host restarts during a job.
+- **Multi-host** — a manager in Docker plus a lightweight agent on each host; TLS-protected agent communication.
+- Dark and light theme, mobile layout, Polish and English UI.
+
+## Being built now (next releases)
+
+- **Universal image** — no host names baked in; hosts, backup targets and repositories configured in the GUI.
+- **Host pairing** — add a machine from the panel: one-time token + one installation command for the agent.
+- **Informed choice of backup mechanism** — pick any mechanism for an application; it is enabled only after a test backup *and* a sandbox restore test pass. If it fails, HBM tests the next mechanism and enables the first one that works.
+- **UI in six languages** — English, Polish, German, Spanish, French, Italian.
+
+See the full [ROADMAP](ROADMAP.md).
+
+## Planned platform
+
+- Manager: Docker image (amd64 and arm64)
+- Hosts: Ubuntu, Debian, Linux Mint (systemd agent; container agent as an option)
+- Backup engine: BorgBackup (existing Borg encryption, no extra layer); LuckyBackup optional
+
+## Feedback
+
+Ideas, questions and use cases are welcome — open an [issue](../../issues/new/choose). Once test builds are available, bug reports from real homelabs will be the most valuable help.
+
+## Support the project
+
+HBM is built after hours by one person. If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/spdpc) ☕ — donations go directly into development: AI coding tools, and an extra mini-PC to test installations on clean machines.
+
+## License
+
+The license will be chosen before the first public release. Until then, all rights are reserved by the author.
