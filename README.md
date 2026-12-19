@@ -4,7 +4,7 @@
 
 🇵🇱 [Wersja polska](README.pl.md) · 🗺️ [Roadmap](ROADMAP.md) · ☕ [Buy me a coffee](https://buymeacoffee.com/spdpc)
 
-> **Status: in active development, not yet released.** The code is developed in a private repository and tested daily on the author's own homelab (two hosts, x86_64 and arm64). This repository will receive the first public, installable release — the target is **Q1 2027**. Until then it holds the project goals, the roadmap and the place for your feedback.
+> **Status: in active development, not yet released.** The code is developed in a private repository and tested daily on the author's own homelab (two x86_64 hosts). This repository will receive the first public, installable release — the target is **Q1 2027**. Until then it holds the project goals, the roadmap and the place for your feedback.
 
 ![HomeLab Backup Manager dashboard](docs/screenshots/dashboard.png)
 

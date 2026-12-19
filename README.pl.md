@@ -4,7 +4,7 @@
 
 🇬🇧 [English version](README.md) · 🗺️ [Roadmapa](ROADMAP.pl.md) · ☕ [Buy me a coffee](https://buymeacoffee.com/spdpc)
 
-> **Status: w aktywnym rozwoju, jeszcze bez wydania.** Kod powstaje w prywatnym repozytorium i jest testowany codziennie w homelabie autora (dwa hosty, x86_64 i arm64). To repozytorium dostanie pierwsze publiczne wydanie do instalacji — cel to **I kwartał 2027**. Do tego czasu są tu założenia projektu, roadmapa i miejsce na Twój feedback.
+> **Status: w aktywnym rozwoju, jeszcze bez wydania.** Kod powstaje w prywatnym repozytorium i jest testowany codziennie w homelabie autora (dwa hosty x86_64). To repozytorium dostanie pierwsze publiczne wydanie do instalacji — cel to **I kwartał 2027**. Do tego czasu są tu założenia projektu, roadmapa i miejsce na Twój feedback.
 
 ![HomeLab Backup Manager dashboard](docs/screenshots/dashboard.png)
 
