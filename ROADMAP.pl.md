@@ -38,7 +38,7 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 ## 1.2.0 — pierwsze publiczne wydanie (cel: I kwartał 2027) 📋
 
 - 📋 Kreator pierwszego uruchomienia: konto administratora, host główny, cel kopii, klucz repozytorium — bez ręcznej edycji plików
-- 📋 Obraz wieloarchitekturowy (amd64, arm64) opublikowany w rejestrze
+- 📋 Obraz (amd64 / x86_64) opublikowany w rejestrze
 - 📋 Testy na czystych maszynach Ubuntu 24.04, Debian 12 i Linux Mint 22; instrukcja instalacji i aktualizacji
 - 📋 Wybrana i opublikowana licencja
 
@@ -47,6 +47,7 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - 💡 Kopia repozytoriów Borg poza głównym serwerem (druga maszyna albo dysk zewnętrzny)
 - 💡 Kopia niezmienialna (WORM): repozytorium Borg w trybie append-only na osobnej maszynie albo S3 z Object Lock — retencją zajmuje się zaufana maszyna
 - 💡 Więcej kopii baz danych świadomych aplikacji (zrzuty PostgreSQL, MariaDB)
+- 💡 Obraz arm64 (np. Raspberry Pi) — dopiero gdy będzie sprzęt do testów
 - 💡 **2.0:** Disaster Recovery — odbudowa hosta z kopii
 
 Masz pomysł? [Załóż zgłoszenie](../../issues/new/choose).

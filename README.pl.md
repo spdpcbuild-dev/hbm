@@ -40,7 +40,7 @@ Pełny plan: [ROADMAPA](ROADMAP.pl.md).
 
 ## Planowana platforma
 
-- Manager: obraz Docker (amd64 i arm64)
+- Manager: obraz Docker (amd64 / x86_64)
 - Hosty: Ubuntu, Debian, Linux Mint (agent systemd; agent w kontenerze jako opcja)
 - Silnik kopii: BorgBackup (szyfrowanie Borga, bez dodatkowej warstwy); LuckyBackup opcjonalnie
 

@@ -38,7 +38,7 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 ## 1.2.0 — first public release (target: Q1 2027) 📋
 
 - 📋 First-run wizard: admin account, main host, backup target, repository key — no manual file editing
-- 📋 Multi-architecture image (amd64, arm64) published in a registry
+- 📋 Image (amd64 / x86_64) published in a registry
 - 📋 Tested on clean Ubuntu 24.04, Debian 12 and Linux Mint 22 machines; installation and upgrade guide
 - 📋 License chosen and published
 
@@ -47,6 +47,7 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 💡 Off-site copy of Borg repositories (second machine or external disk)
 - 💡 Immutable (WORM) copy: append-only Borg repository on a separate machine or S3 with Object Lock — retention handled by a trusted machine
 - 💡 More application-aware database backups (PostgreSQL, MariaDB dumps)
+- 💡 arm64 image (e.g. Raspberry Pi) — only once there is hardware to test it on
 - 💡 **2.0:** Disaster Recovery — rebuilding a host from backups
 
 Have an idea? [Open an issue](../../issues/new/choose).

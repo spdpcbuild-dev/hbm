@@ -30,7 +30,7 @@ body:
       label: Architecture
       options:
         - amd64 (x86_64)
-        - arm64 (e.g. Raspberry Pi)
+        - Other
   - type: textarea
     id: what
     attributes:

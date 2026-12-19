@@ -40,7 +40,7 @@ See the full [ROADMAP](ROADMAP.md).
 
 ## Planned platform
 
-- Manager: Docker image (amd64 and arm64)
+- Manager: Docker image (amd64 / x86_64)
 - Hosts: Ubuntu, Debian, Linux Mint (systemd agent; container agent as an option)
 - Backup engine: BorgBackup (existing Borg encryption, no extra layer); LuckyBackup optional
 
