@@ -23,10 +23,12 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **Full backup coverage with BorgBackup** — whole system, home folders and container applications, plus LuckyBackup sync jobs. Run on demand or on schedules managed in the panel.
 - **Container application detection** — a new Docker / Compose application appears in the panel automatically; one click gives it a protection profile: a backup mechanism paired with the matching restore mechanism.
 - **Restore from the GUI** — pick an archive, preview it, restore one application. A safety backup of the current state is made first, and the restore can be rolled back.
+- **Backups page** — one month calendar for all hosts: which hosts were backed up each day, how many jobs failed or finished with a warning; click a day to see the system, home and container archives kept by retention, restore or delete them.
 - **Retention** with a dry run before anything is pruned.
 - **Repository health** — Borg repository verification, detection of interrupted transactions and stale locks, with guided repair.
 - **Readable failures** — the exact cause of a failed job (Borg and engine output) in the job details; alerts for failed nightly backups and host restarts during a job.
 - **Multi-host** — a manager in Docker plus a lightweight agent on each host; TLS-protected agent communication.
+- Dashboard with recent events (10 newest, or every job of the last 7 days), application icons fetched automatically.
 - Dark and light theme, mobile layout, Polish and English UI.
 
 ## Being built now (next releases)
@@ -34,6 +36,8 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **Universal image** — no host names baked in; hosts, backup targets and repositories configured in the GUI.
 - **Host pairing** — add a machine from the panel: one-time token + one installation command for the agent.
 - **Informed choice of backup mechanism** — pick any mechanism for an application; it is enabled only after a test backup *and* a sandbox restore test pass. If it fails, HBM tests the next mechanism and enables the first one that works.
+- **LuckyBackup reverse sync** — copy files back from the backup disk to the source: mandatory dry-run preview, nothing is deleted, overwritten files are kept aside. In testing.
+- **Live LuckyBackup progress on the dashboard** — transfer and charts like for Borg jobs, for scheduled, test and reverse runs.
 - **UI in six languages** — English, Polish, German, Spanish, French, Italian.
 
 See the full [ROADMAP](ROADMAP.md).

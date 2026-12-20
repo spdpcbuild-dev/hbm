@@ -2,7 +2,7 @@
 
 🇵🇱 [Wersja polska](ROADMAP.pl.md)
 
-Status as of **December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
+Status as of **20 December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
 
 Legend: ✅ done and running in production on the author's homelab · 🚧 in progress · 📋 planned · 💡 idea for later
 
@@ -22,6 +22,10 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 ## 1.1.9 — universal image for invited testers 🚧
 
 - ✅ Container application detection: Docker/Compose applications grouped by stack, protection status, one-click protection profile (backup + matching restore); verified with a full live backup → restore cycle
+- ✅ Backups page: one month calendar for all hosts (hosts per day, failed and warning jobs), archives per day and category with restore and delete
+- ✅ Dashboard: recent events expandable to every job of the last 7 days; application icons matched automatically
+- 🚧 LuckyBackup reverse sync (backup disk → source): dry-run preview first, no deletions, overwritten files kept aside — in testing
+- 🚧 Live LuckyBackup progress on the dashboard (transfer, charts) like for Borg jobs
 - 🚧 Informed choice of backup mechanism per application (stop–copy–start, live database dump, home-folder copy, exclude). A mechanism is enabled only after a test backup and a sandbox restore test pass; on failure HBM tests and enables the next working one
 - 📋 Hosts in a registry instead of hard-coded names
 - 📋 Generic backup engine (one core instead of per-host layers)

@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](ROADMAP.md)
 
-Stan na **grudzień 2026**. Terminy to cele, nie obietnice — HBM rozwija jedna osoba, po godzinach.
+Stan na **20 grudnia 2026**. Terminy to cele, nie obietnice — HBM rozwija jedna osoba, po godzinach.
 
 Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakcie · 📋 zaplanowane · 💡 pomysł na później
 
@@ -22,6 +22,10 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 ## 1.1.9 — obraz uniwersalny dla zaproszonych testerów 🚧
 
 - ✅ Wykrywanie aplikacji kontenerowych: aplikacje Docker/Compose pogrupowane według stacków, status ochrony, profil ochrony jednym kliknięciem (kopia + pasujące odtwarzanie); potwierdzone pełnym cyklem kopia → odtworzenie na żywo
+- ✅ Strona Kopie zapasowe: jeden kalendarz miesięczny dla wszystkich hostów (hosty w dniu, zadania z błędem i ostrzeżeniem), archiwa według dnia i kategorii z przywracaniem i usuwaniem
+- ✅ Pulpit: ostatnie zdarzenia rozwijane do wszystkich zadań z ostatnich 7 dni; ikony aplikacji dopasowywane automatycznie
+- 🚧 Odwrotna synchronizacja LuckyBackup (dysk kopii → źródło): najpierw podgląd na sucho, bez usuwania, nadpisywane pliki odkładane na bok — w testach
+- 🚧 Postęp zadań LuckyBackup na pulpicie na żywo (transfer, wykresy) jak przy zadaniach Borg
 - 🚧 Świadomy wybór mechanizmu kopii dla aplikacji (zatrzymaj–kopiuj–uruchom, zrzut bazy na żywo, kopia folderu domowego, wykluczenie). Mechanizm włącza się dopiero po udanej kopii testowej i teście odtworzenia w piaskownicy; po porażce HBM sprawdza i włącza kolejny działający
 - 📋 Hosty w rejestrze zamiast nazw na sztywno
 - 📋 Ogólny silnik kopii (jeden rdzeń zamiast warstw per host)

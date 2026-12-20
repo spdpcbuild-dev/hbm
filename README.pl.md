@@ -23,10 +23,12 @@ Budowane od połowy listopada 2026, działa produkcyjnie w homelabie autora:
 - **Pełne pokrycie kopiami BorgBackup** — cały system, foldery domowe i aplikacje kontenerowe, do tego zadania synchronizacji LuckyBackup. Uruchamiane na żądanie albo z harmonogramów zarządzanych w panelu.
 - **Wykrywanie aplikacji kontenerowych** — nowa aplikacja Docker / Compose sama pojawia się w panelu; jednym kliknięciem dostaje profil ochrony: mechanizm kopii połączony z pasującym mechanizmem odtwarzania.
 - **Odtwarzanie z GUI** — wybór archiwum, podgląd, odtworzenie jednej aplikacji. Najpierw powstaje kopia bezpieczeństwa bieżącego stanu, a odtworzenie można cofnąć.
+- **Strona Kopie zapasowe** — jeden kalendarz miesięczny dla wszystkich hostów: które hosty miały kopię danego dnia, ile zadań skończyło się błędem lub ostrzeżeniem; po kliknięciu dnia archiwa systemu, folderów domowych i aplikacji zachowane przez retencję, z przywracaniem i usuwaniem.
 - **Retencja** z przebiegiem na sucho przed usunięciem czegokolwiek.
 - **Kondycja repozytoriów** — weryfikacja repozytoriów Borg, wykrywanie przerwanych transakcji i nieaktualnych blokad, prowadzona naprawa.
 - **Czytelne błędy** — dokładna przyczyna nieudanego zadania (wyjście Borga i silnika) w szczegółach; alarmy o nieudanej nocnej kopii i o restarcie hosta w trakcie zadania.
 - **Wiele hostów** — manager w Dockerze i lekki agent na każdym hoście; komunikacja agenta chroniona TLS.
+- Pulpit z ostatnimi zdarzeniami (10 najnowszych albo wszystkie zadania z ostatnich 7 dni), ikony aplikacji pobierane automatycznie.
 - Motyw ciemny i jasny, widok mobilny, interfejs po polsku i angielsku.
 
 ## W budowie (najbliższe wydania)
@@ -34,6 +36,8 @@ Budowane od połowy listopada 2026, działa produkcyjnie w homelabie autora:
 - **Obraz uniwersalny** — bez nazw hostów na sztywno; hosty, cele kopii i repozytoria konfigurowane w GUI.
 - **Parowanie hostów** — dodanie maszyny z panelu: jednorazowy token + jedno polecenie instalacji agenta.
 - **Świadomy wybór mechanizmu kopii** — dowolny mechanizm dla aplikacji; włącza się dopiero, gdy przejdzie kopia testowa *i* test odtworzenia w piaskownicy. Jeśli zawiedzie, HBM sprawdza kolejny mechanizm i włącza pierwszy działający.
+- **Odwrotna synchronizacja LuckyBackup** — przywrócenie plików z dysku kopii do źródła: obowiązkowy podgląd na sucho, nic nie jest usuwane, nadpisywane pliki są odkładane na bok. W testach.
+- **Postęp zadań LuckyBackup na pulpicie na żywo** — transfer i wykresy jak przy zadaniach Borg, dla uruchomień z harmonogramu, testowych i odwrotnych.
 - **Interfejs w sześciu językach** — polski, angielski, niemiecki, hiszpański, francuski, włoski.
 
 Pełny plan: [ROADMAPA](ROADMAP.pl.md).
