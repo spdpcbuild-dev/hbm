@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](ROADMAP.md)
 
-Stan na **20 grudnia 2026**. Terminy to cele, nie obietnice — HBM rozwija jedna osoba, po godzinach.
+Stan na **22 grudnia 2026**. Terminy to cele, nie obietnice — HBM rozwija jedna osoba, po godzinach.
 
 Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakcie · 📋 zaplanowane · 💡 pomysł na później
 
@@ -17,9 +17,9 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - ✅ Weryfikacja repozytoriów Borg, wykrywanie przerwanych transakcji i nieaktualnych blokad, prowadzona naprawa
 - ✅ Dokładna przyczyna błędu w szczegółach zadania; alarmy o nieudanej nocnej kopii i restarcie hosta w trakcie zadania
 - ✅ Pulpit, przeglądarka logów, motyw ciemny/jasny, widok mobilny, interfejs PL/EN
-- ✅ Eksport i import konfiguracji
+- ✅ Podstawowy eksport i import konfiguracji (pełna kopia instalacji zaplanowana w 1.1.9)
 
-## 1.1.9 — obraz uniwersalny dla zaproszonych testerów 🚧
+## 1.1.9 — domknięcie funkcjonalne i testy (styczeń 2027) 🚧
 
 - ✅ Wykrywanie aplikacji kontenerowych: aplikacje Docker/Compose pogrupowane według stacków, status ochrony, profil ochrony jednym kliknięciem (kopia + pasujące odtwarzanie); potwierdzone pełnym cyklem kopia → odtworzenie na żywo
 - ✅ Strona Kopie zapasowe: jeden kalendarz miesięczny dla wszystkich hostów (hosty w dniu, zadania z błędem i ostrzeżeniem), archiwa według dnia i kategorii z przywracaniem i usuwaniem
@@ -31,25 +31,33 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - 📋 Ogólny silnik kopii (jeden rdzeń zamiast warstw per host)
 - 📋 Cele kopii (dyski, repozytoria Borg) konfigurowane w GUI, z kontrolą montowania
 - 📋 Pełne tłumaczenie interfejsu: polski, angielski, niemiecki, hiszpański, francuski, włoski
-- Dystrybucja: prywatna, dla zaproszonych testerów
+- 📋 Cele lokalne i SMB per host, konfiguracja ścieżek i bezpiecznie przechowywanych poświadczeń; zalecane dedykowane konto dla HBM.
+- 📋 Dokończenie odtwarzania HOME (folder i pełny HOME z kopią bezpieczeństwa), blokady archiwów przed retencją, rozmiary archiwów, profile i raportowanie.
+- 📋 Opcjonalny automatyczny test odtwarzania: przy zadaniu ręcznym i osobno dla każdego zadania harmonogramu; domyślnie wyłączony, izolowany, z niezależnym wynikiem.
+- 📋 Słownik interpretacji błędów silników i skryptów, czytelne komunikaty, pełne logi techniczne w panelu administratora.
+- 📋 Role: administrator, operator (backup i izolowany test bez produkcyjnego restore), obserwator (tylko odczyt); kontrola uprawnień w backendzie.
+- 📋 Ochrona Borg append-only, indywidualne poświadczenia hostów, rozdzielenie uprawnień backupu i retencji, zabezpieczenia przed nieautoryzowanym usuwaniem archiwów. To nie jest pełny WORM; ochrona na lokalnym dysku i zwykłym SMB jest ograniczona.
+- 📋 Pełny szyfrowany eksport/import konfiguracji po reinstalacji, z zachowaniem historii, ustawień i powiązań agentów.
+- 📋 Ustawienia → O HBM: wersja i ostatnie zmiany, geneza projektu, technologie, podziękowania i linki do [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) i rsync, informacje licencyjne, krótka nota o autorze oraz publiczne repozytorium HBM.
+- 📋 Testy regresji, poprawki stabilności i automatyczna publikacja zweryfikowanego wydania z opisem zmian.
+- Dotychczasowe silniki BorgBackup i LuckyBackup oraz architektura jeden Manager + agent na każdym hoście pozostają. Cel: do 10 hostów. **Bez uniwersalnego obrazu w 1.1.9.**
 
-## 1.1.10 — parowanie hostów 📋
+## 1.2.0 — uniwersalny obraz, parowanie i beta testy, następnie pierwsze publiczne wydanie (cel: I kwartał 2027) 📋
 
 - 📋 „Dodaj host” w panelu: jednorazowy, krótko ważny token i jedno polecenie instalacji agenta
 - 📋 Para kluczy na hoście; klucz prywatny nie opuszcza hosta; odłączanie hosta
-- 📋 Instalator agenta dla Ubuntu, Debiana, Linux Minta (systemd); agent w kontenerze jako opcja
+- 📋 Instalator agenta dla Ubuntu, Debiana, Linux Minta i zgodnych systemów opartych na Debianie, w tym OpenMediaVault (systemd); agent w kontenerze jako opcja
 
-## 1.2.0 — pierwsze publiczne wydanie (cel: I kwartał 2027) 📋
 
 - 📋 Kreator pierwszego uruchomienia: konto administratora, host główny, cel kopii, klucz repozytorium — bez ręcznej edycji plików
-- 📋 Obraz (amd64 / x86_64) opublikowany w rejestrze
+- 📋 Uniwersalny obraz amd64/x86_64; najpierw zaproszeni beta testerzy i instrukcje instalacji Managera i agenta, następnie publikacja stabilna w rejestrze po weryfikacji. Rekrutacja testerów m.in. przez LinkedIn.
 - 📋 Testy na czystych maszynach Ubuntu 24.04, Debian 12 i Linux Mint 22; instrukcja instalacji i aktualizacji
 - 📋 Wybrana i opublikowana licencja
 
 ## Później 💡
 
 - 💡 Kopia repozytoriów Borg poza głównym serwerem (druga maszyna albo dysk zewnętrzny)
-- 💡 Kopia niezmienialna (WORM): repozytorium Borg w trybie append-only na osobnej maszynie albo S3 z Object Lock — retencją zajmuje się zaufana maszyna
+- 💡 Pełna niezmienialność kopii (WORM): np. magazyn z Object Lock lub równoważne rozwiązanie; niezależnie od ograniczonego append-only w 1.1.9.
 - 💡 Więcej kopii baz danych świadomych aplikacji (zrzuty PostgreSQL, MariaDB)
 - 💡 Obraz arm64 — dopiero gdy będzie sprzęt do testów
 - 💡 **2.0:** Disaster Recovery — odbudowa hosta z kopii
