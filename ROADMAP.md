@@ -2,7 +2,7 @@
 
 🇵🇱 [Wersja polska](ROADMAP.pl.md)
 
-Status as of **20 December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
+Status as of **22 December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
 
 Legend: ✅ done and running in production on the author's homelab · 🚧 in progress · 📋 planned · 💡 idea for later
 
@@ -17,9 +17,9 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - ✅ Borg repository verification, detection of interrupted transactions and stale locks, guided repair
 - ✅ Exact failure cause in job details; alerts for failed nightly backups and host restarts during a job
 - ✅ Dashboard, log viewer, dark/light theme, mobile layout, PL/EN UI
-- ✅ Configuration export/import
+- ✅ Basic configuration export/import (full installation export planned in 1.1.9)
 
-## 1.1.9 — universal image for invited testers 🚧
+## 1.1.9 — functional completion and testing (January 2027) 🚧
 
 - ✅ Container application detection: Docker/Compose applications grouped by stack, protection status, one-click protection profile (backup + matching restore); verified with a full live backup → restore cycle
 - ✅ Backups page: one month calendar for all hosts (hosts per day, failed and warning jobs), archives per day and category with restore and delete
@@ -31,25 +31,33 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 📋 Generic backup engine (one core instead of per-host layers)
 - 📋 Backup targets (disks, Borg repositories) configured in the GUI, with mount checks
 - 📋 UI fully translated: English, Polish, German, Spanish, French, Italian
-- Distribution: private, for invited testers
+- 📋 Per-host local and SMB backup targets, configurable paths and securely stored credentials; dedicated HBM account recommended.
+- 📋 Complete HOME restore (selected folder or full HOME with safety backup), archive retention locks and sizes, profiles and reporting.
+- 📋 Optional automatic restore testing for manual jobs and independently for each scheduled job; off by default, isolated, separately reported.
+- 📋 Error interpretation catalogue for engines and scripts, clear user messages, full technical log viewer in administrator settings.
+- 📋 User roles: administrator, operator (backup and isolated tests, no production restore), viewer (read-only); backend-enforced permissions.
+- 📋 Borg append-only protection with individual host credentials, separation of backup and retention privileges, safeguards against unauthorized archive deletion. Not full WORM; protection for local disks and ordinary SMB shares is limited.
+- 📋 Full encrypted configuration export/import after reinstallation, preserving history, settings and agent associations.
+- 📋 Settings → About HBM: version and release notes, project origins, technologies, acknowledgement and links to [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) and rsync, license information, a short author bio and the public HBM repository.
+- 📋 Regression testing, stability fixes and automatic publication of verified releases with release notes.
+- Existing BorgBackup and LuckyBackup engines and the one-manager, per-host agent architecture remain. Target: up to 10 hosts. **No universal image in 1.1.9.**
 
-## 1.1.10 — host pairing 📋
+## 1.2.0 — universal image, host pairing and beta testing, then first public release (target: Q1 2027) 📋
 
 - 📋 "Add host" in the panel: one-time, short-lived token and a single agent installation command
 - 📋 Per-host key pair; private keys never leave the host; revoking a host
-- 📋 Agent installer for Ubuntu, Debian, Linux Mint (systemd); container agent as an option
+- 📋 Agent installer for Ubuntu, Debian, Linux Mint and compatible Debian-based systems including OpenMediaVault (systemd); container agent as an option
 
-## 1.2.0 — first public release (target: Q1 2027) 📋
 
 - 📋 First-run wizard: admin account, main host, backup target, repository key — no manual file editing
-- 📋 Image (amd64 / x86_64) published in a registry
+- 📋 Universal amd64/x86_64 image: invited beta testers and manager/agent installation guides first, stable registry publication only after validation. Recruit testers via LinkedIn and other communities.
 - 📋 Tested on clean Ubuntu 24.04, Debian 12 and Linux Mint 22 machines; installation and upgrade guide
 - 📋 License chosen and published
 
 ## Later 💡
 
 - 💡 Off-site copy of Borg repositories (second machine or external disk)
-- 💡 Immutable (WORM) copy: append-only Borg repository on a separate machine or S3 with Object Lock — retention handled by a trusted machine
+- 💡 Full immutable (WORM) copy: e.g. storage with Object Lock or an equivalent solution, distinct from limited append-only protection planned for 1.1.9.
 - 💡 More application-aware database backups (PostgreSQL, MariaDB dumps)
 - 💡 arm64 image — only once there is hardware to test it on
 - 💡 **2.0:** Disaster Recovery — rebuilding a host from backups
