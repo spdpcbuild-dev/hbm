@@ -40,6 +40,7 @@ Budowane od połowy listopada 2026, działa produkcyjnie w homelabie autora:
 - **Postęp zadań LuckyBackup na pulpicie na żywo** — transfer i wykresy jak przy zadaniach Borg, dla uruchomień z harmonogramu, testowych i odwrotnych.
 - **Role użytkowników** — administrator, operator (uruchamia kopie i sprawdzenia, bez odtwarzania na produkcji i usuwania), obserwator (tylko odczyt); uprawnienia sprawdza serwer, odmowy trafiają do audytu. Panel pozwala nadać rolę i ukrywa niedostępne akcje.
 - **Logowanie przez GitHub** — administrator konfiguruje aplikację GitHub OAuth w panelu (Moje konto → OAuth / GitHub); każdy użytkownik może połączyć swoje konto. Sekret nie jest nigdy pokazywany, a HBM nie musi być dostępny z internetu.
+- **Hasło i klucz repozytorium Borg** — administrator może je wyświetlić w Ustawienia → Cele backupu po ponownym podaniu hasła HBM; dane są szyfrowane na hoście, znikają po 60 s i nie trafiają do bazy ani logów.
 
 Pełny plan: [ROADMAPA](ROADMAP.pl.md).
 

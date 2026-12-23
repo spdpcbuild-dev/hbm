@@ -40,7 +40,8 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - ✅ Wyszukiwarka sekcji w nagłówku ze skrótem Ctrl+K
 - 📋 Ochrona Borg append-only, indywidualne poświadczenia hostów, rozdzielenie uprawnień backupu i retencji, zabezpieczenia przed nieautoryzowanym usuwaniem archiwów. To nie jest pełny WORM; ochrona na lokalnym dysku i zwykłym SMB jest ograniczona.
 - 📋 Pełny szyfrowany eksport/import konfiguracji po reinstalacji, z zachowaniem historii, ustawień i powiązań agentów.
-- 📋 Ustawienia → O HBM: wersja i ostatnie zmiany, geneza projektu, technologie, podziękowania i linki do [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) i rsync, informacje licencyjne, krótka nota o autorze oraz publiczne repozytorium HBM.
+- ✅ Strona „O HBM” (menu konta): wersja i ostatnie zmiany, geneza projektu, możliwości i uczciwe ograniczenia (m.in. append-only to nie WORM), podziękowania z licencjami i linkami do [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) i rsync, krótka nota o autorze, link do tego repozytorium.
+- ✅ Podgląd hasła i klucza repozytorium Borg dla administratora (Ustawienia → Cele backupu): ponowne hasło HBM, dane zaszyfrowane na hoście dla managera i odbierane jednorazowo, auto-ukrycie po 60 s, wpis w audycie bez wartości.
 - 📋 Testy regresji, poprawki stabilności i automatyczna publikacja zweryfikowanego wydania z opisem zmian.
 - Dotychczasowe silniki BorgBackup i LuckyBackup oraz architektura jeden Manager + agent na każdym hoście pozostają. Cel: do 10 hostów. **Bez uniwersalnego obrazu w 1.1.9.**
 
