@@ -29,7 +29,7 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **Readable failures** — the exact cause of a failed job (Borg and engine output) in the job details; alerts for failed nightly backups and host restarts during a job.
 - **Multi-host** — a manager in Docker plus a lightweight agent on each host; TLS-protected agent communication.
 - Dashboard with recent events (10 newest, or every job of the last 7 days), application icons fetched automatically.
-- Dark and light theme, mobile layout, Polish and English UI.
+- Dark and light theme, mobile layout; interface in six languages: English, Polish, German, Spanish, French, Italian (language chosen in Settings → Configuration).
 
 ## Being built now (next releases)
 
@@ -38,7 +38,7 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **Informed choice of backup mechanism** — pick any mechanism for an application; it is enabled only after a test backup *and* a sandbox restore test pass. If it fails, HBM tests the next mechanism and enables the first one that works.
 - **LuckyBackup reverse sync** — copy files back from the backup disk to the source: mandatory dry-run preview, nothing is deleted, overwritten files are kept aside. In testing.
 - **Live LuckyBackup progress on the dashboard** — transfer and charts like for Borg jobs, for scheduled, test and reverse runs.
-- **UI in six languages** — English, Polish, German, Spanish, French, Italian.
+- **User roles** — administrator, operator (runs backups and checks, no production restore or deletion), observer (read-only); permissions enforced by the server, refusals recorded in the audit log. Server side done, panel in progress.
 
 See the full [ROADMAP](ROADMAP.md).
 

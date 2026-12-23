@@ -2,7 +2,7 @@
 
 🇵🇱 [Wersja polska](ROADMAP.pl.md)
 
-Status as of **22 December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
+Status as of **23 December 2026**. Dates are targets, not promises — HBM is a one-person, after-hours project.
 
 Legend: ✅ done and running in production on the author's homelab · 🚧 in progress · 📋 planned · 💡 idea for later
 
@@ -30,12 +30,12 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 📋 Hosts in a registry instead of hard-coded names
 - 📋 Generic backup engine (one core instead of per-host layers)
 - 📋 Backup targets (disks, Borg repositories) configured in the GUI, with mount checks
-- 📋 UI fully translated: English, Polish, German, Spanish, French, Italian
+- ✅ Interface in six languages: English, Polish, German, Spanish, French, Italian; language chosen in Settings → Configuration (server messages still in English)
 - 📋 Per-host local and SMB backup targets, configurable paths and securely stored credentials; dedicated HBM account recommended.
 - 📋 Complete HOME restore (selected folder or full HOME with safety backup), archive retention locks and sizes, profiles and reporting.
 - 📋 Optional automatic restore testing for manual jobs and independently for each scheduled job; off by default, isolated, separately reported.
 - 📋 Error interpretation catalogue for engines and scripts, clear user messages, full technical log viewer in administrator settings.
-- 📋 User roles: administrator, operator (backup and isolated tests, no production restore), viewer (read-only); backend-enforced permissions.
+- 🚧 User roles (server-side checks done, panel in progress): administrator, operator (backup and isolated tests, no production restore), observer (read-only); backend-enforced permissions.
 - 📋 Borg append-only protection with individual host credentials, separation of backup and retention privileges, safeguards against unauthorized archive deletion. Not full WORM; protection for local disks and ordinary SMB shares is limited.
 - 📋 Full encrypted configuration export/import after reinstallation, preserving history, settings and agent associations.
 - 📋 Settings → About HBM: version and release notes, project origins, technologies, acknowledgement and links to [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) and rsync, license information, a short author bio and the public HBM repository.
