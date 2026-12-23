@@ -38,7 +38,7 @@ Budowane od połowy listopada 2026, działa produkcyjnie w homelabie autora:
 - **Świadomy wybór mechanizmu kopii** — dowolny mechanizm dla aplikacji; włącza się dopiero, gdy przejdzie kopia testowa *i* test odtworzenia w piaskownicy. Jeśli zawiedzie, HBM sprawdza kolejny mechanizm i włącza pierwszy działający.
 - **Odwrotna synchronizacja LuckyBackup** — przywrócenie plików z dysku kopii do źródła: obowiązkowy podgląd na sucho, nic nie jest usuwane, nadpisywane pliki są odkładane na bok. W testach.
 - **Postęp zadań LuckyBackup na pulpicie na żywo** — transfer i wykresy jak przy zadaniach Borg, dla uruchomień z harmonogramu, testowych i odwrotnych.
-- **Role użytkowników** — administrator, operator (uruchamia kopie i sprawdzenia, bez odtwarzania na produkcji i usuwania), obserwator (tylko odczyt); uprawnienia sprawdza serwer, odmowy trafiają do audytu. Część serwerowa gotowa, panel w trakcie.
+- **Role użytkowników** — administrator, operator (uruchamia kopie i sprawdzenia, bez odtwarzania na produkcji i usuwania), obserwator (tylko odczyt); uprawnienia sprawdza serwer, odmowy trafiają do audytu. Panel pozwala nadać rolę i ukrywa niedostępne akcje.
 - **Logowanie przez GitHub** — administrator konfiguruje aplikację GitHub OAuth w panelu (Moje konto → OAuth / GitHub); każdy użytkownik może połączyć swoje konto. Sekret nie jest nigdy pokazywany, a HBM nie musi być dostępny z internetu.
 
 Pełny plan: [ROADMAPA](ROADMAP.pl.md).

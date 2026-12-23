@@ -36,7 +36,8 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 📋 Complete HOME restore (selected folder or full HOME with safety backup), archive retention locks and sizes, profiles and reporting.
 - 📋 Optional automatic restore testing for manual jobs and independently for each scheduled job; off by default, isolated, separately reported.
 - 📋 Error interpretation catalogue for engines and scripts, clear user messages, full technical log viewer in administrator settings.
-- 🚧 User roles (server-side checks done, panel in progress): administrator, operator (backup and isolated tests, no production restore), observer (read-only); backend-enforced permissions.
+- ✅ Roles: administrator, operator (backups and checks, no production restore, deletion or configuration), observer (read-only); permissions enforced by the server, the panel hides pages and buttons a role cannot use, refusals recorded in the audit log.
+- ✅ Section search in the header with the Ctrl+K shortcut
 - 📋 Borg append-only protection with individual host credentials, separation of backup and retention privileges, safeguards against unauthorized archive deletion. Not full WORM; protection for local disks and ordinary SMB shares is limited.
 - 📋 Full encrypted configuration export/import after reinstallation, preserving history, settings and agent associations.
 - 📋 Settings → About HBM: version and release notes, project origins, technologies, acknowledgement and links to [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) and rsync, license information, a short author bio and the public HBM repository.

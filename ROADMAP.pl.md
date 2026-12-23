@@ -36,7 +36,8 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - 📋 Dokończenie odtwarzania HOME (folder i pełny HOME z kopią bezpieczeństwa), blokady archiwów przed retencją, rozmiary archiwów, profile i raportowanie.
 - 📋 Opcjonalny automatyczny test odtwarzania: przy zadaniu ręcznym i osobno dla każdego zadania harmonogramu; domyślnie wyłączony, izolowany, z niezależnym wynikiem.
 - 📋 Słownik interpretacji błędów silników i skryptów, czytelne komunikaty, pełne logi techniczne w panelu administratora.
-- 🚧 Role (sprawdzanie uprawnień w backendzie gotowe, panel w trakcie): administrator, operator (backup i izolowany test bez produkcyjnego restore), obserwator (tylko odczyt); kontrola uprawnień w backendzie.
+- ✅ Role: administrator, operator (kopie i sprawdzenia, bez odtwarzania na produkcji, usuwania i konfiguracji), obserwator (tylko odczyt); uprawnienia sprawdza serwer, panel ukrywa niedostępne strony i przyciski, odmowy trafiają do audytu.
+- ✅ Wyszukiwarka sekcji w nagłówku ze skrótem Ctrl+K
 - 📋 Ochrona Borg append-only, indywidualne poświadczenia hostów, rozdzielenie uprawnień backupu i retencji, zabezpieczenia przed nieautoryzowanym usuwaniem archiwów. To nie jest pełny WORM; ochrona na lokalnym dysku i zwykłym SMB jest ograniczona.
 - 📋 Pełny szyfrowany eksport/import konfiguracji po reinstalacji, z zachowaniem historii, ustawień i powiązań agentów.
 - 📋 Ustawienia → O HBM: wersja i ostatnie zmiany, geneza projektu, technologie, podziękowania i linki do [BorgBackup](https://github.com/borgbackup/borg), [LuckyBackup](https://luckybackup.sourceforge.net/) i rsync, informacje licencyjne, krótka nota o autorze oraz publiczne repozytorium HBM.

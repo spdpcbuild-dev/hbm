@@ -38,7 +38,7 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **Informed choice of backup mechanism** — pick any mechanism for an application; it is enabled only after a test backup *and* a sandbox restore test pass. If it fails, HBM tests the next mechanism and enables the first one that works.
 - **LuckyBackup reverse sync** — copy files back from the backup disk to the source: mandatory dry-run preview, nothing is deleted, overwritten files are kept aside. In testing.
 - **Live LuckyBackup progress on the dashboard** — transfer and charts like for Borg jobs, for scheduled, test and reverse runs.
-- **User roles** — administrator, operator (runs backups and checks, no production restore or deletion), observer (read-only); permissions enforced by the server, refusals recorded in the audit log. Server side done, panel in progress.
+- **User roles** — administrator, operator (runs backups and checks, no production restore or deletion), observer (read-only); permissions enforced by the server, refusals recorded in the audit log. The panel assigns roles and hides actions a role cannot use.
 - **Sign-in with GitHub** — an administrator sets up the GitHub OAuth App in the panel (My account → OAuth / GitHub); each user can link their account. The secret is never shown, and HBM does not have to be reachable from the internet.
 
 See the full [ROADMAP](ROADMAP.md).
