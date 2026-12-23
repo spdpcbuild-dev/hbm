@@ -39,6 +39,7 @@ Budowane od połowy listopada 2026, działa produkcyjnie w homelabie autora:
 - **Odwrotna synchronizacja LuckyBackup** — przywrócenie plików z dysku kopii do źródła: obowiązkowy podgląd na sucho, nic nie jest usuwane, nadpisywane pliki są odkładane na bok. W testach.
 - **Postęp zadań LuckyBackup na pulpicie na żywo** — transfer i wykresy jak przy zadaniach Borg, dla uruchomień z harmonogramu, testowych i odwrotnych.
 - **Role użytkowników** — administrator, operator (uruchamia kopie i sprawdzenia, bez odtwarzania na produkcji i usuwania), obserwator (tylko odczyt); uprawnienia sprawdza serwer, odmowy trafiają do audytu. Część serwerowa gotowa, panel w trakcie.
+- **Logowanie przez GitHub** — administrator konfiguruje aplikację GitHub OAuth w panelu (Moje konto → OAuth / GitHub); każdy użytkownik może połączyć swoje konto. Sekret nie jest nigdy pokazywany, a HBM nie musi być dostępny z internetu.
 
 Pełny plan: [ROADMAPA](ROADMAP.pl.md).
 
