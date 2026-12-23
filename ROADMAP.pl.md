@@ -30,7 +30,7 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - 📋 Hosty w rejestrze zamiast nazw na sztywno
 - 📋 Ogólny silnik kopii (jeden rdzeń zamiast warstw per host)
 - 📋 Cele kopii (dyski, repozytoria Borg) konfigurowane w GUI, z kontrolą montowania
-- ✅ Interfejs w sześciu językach: polski, angielski, niemiecki, hiszpański, francuski, włoski; wybór w Ustawienia → Konfiguracja (komunikaty serwera jeszcze po angielsku)
+- ✅ Interfejs w sześciu językach: polski, angielski, niemiecki, hiszpański, francuski, włoski; wybór w Ustawienia → Konfiguracja (komunikaty serwera celowo po angielsku)
 - 📋 Cele lokalne i SMB per host, konfiguracja ścieżek i bezpiecznie przechowywanych poświadczeń; zalecane dedykowane konto dla HBM.
 - 📋 Dokończenie odtwarzania HOME (folder i pełny HOME z kopią bezpieczeństwa), blokady archiwów przed retencją, rozmiary archiwów, profile i raportowanie.
 - 📋 Opcjonalny automatyczny test odtwarzania: przy zadaniu ręcznym i osobno dla każdego zadania harmonogramu; domyślnie wyłączony, izolowany, z niezależnym wynikiem.

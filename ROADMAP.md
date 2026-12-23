@@ -30,7 +30,7 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - 📋 Hosts in a registry instead of hard-coded names
 - 📋 Generic backup engine (one core instead of per-host layers)
 - 📋 Backup targets (disks, Borg repositories) configured in the GUI, with mount checks
-- ✅ Interface in six languages: English, Polish, German, Spanish, French, Italian; language chosen in Settings → Configuration (server messages still in English)
+- ✅ Interface in six languages: English, Polish, German, Spanish, French, Italian; language chosen in Settings → Configuration (server messages stay in English by design)
 - 📋 Per-host local and SMB backup targets, configurable paths and securely stored credentials; dedicated HBM account recommended.
 - 📋 Complete HOME restore (selected folder or full HOME with safety backup), archive retention locks and sizes, profiles and reporting.
 - 📋 Optional automatic restore testing for manual jobs and independently for each scheduled job; off by default, isolated, separately reported.
