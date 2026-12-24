@@ -41,6 +41,8 @@ Built since mid-November 2026, running in production on the author's homelab:
 - **User roles** — administrator, operator (runs backups and checks, no production restore or deletion), observer (read-only); permissions enforced by the server, refusals recorded in the audit log. The panel assigns roles and hides actions a role cannot use.
 - **Sign-in with GitHub** — an administrator sets up the GitHub OAuth App in the panel (My account → OAuth / GitHub); each user can link their account. The secret is never shown, and HBM does not have to be reachable from the internet.
 - **Borg repository passphrase and key** — an administrator can view them in Settings → Backup targets after re-entering the HBM password; the data is sealed on the host, disappears after 60 s and never reaches the database or logs.
+- **Restore test** — HBM restores a sample of files from an archive to a separate folder on the backup disk, checks and removes them; after a manual backup, for chosen schedules or on demand. Result in Repository health and on the dashboard.
+- **Error explanations** — on a failed job: what happened, how it affects the backup and what to do.
 
 See the full [ROADMAP](ROADMAP.md).
 

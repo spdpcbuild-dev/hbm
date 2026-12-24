@@ -34,8 +34,10 @@ Legenda: ✅ zrobione i działa produkcyjnie w homelabie autora · 🚧 w trakci
 - ✅ Logowanie przez GitHub (OAuth) konfigurowane w panelu przez administratora: Client ID i sekret wpisywane w Moje konto → OAuth / GitHub, sekret nigdy nie wraca do przeglądarki ani do logów; HBM nie musi być dostępny z internetu
 - 📋 Cele lokalne i SMB per host, konfiguracja ścieżek i bezpiecznie przechowywanych poświadczeń; zalecane dedykowane konto dla HBM.
 - 📋 Dokończenie odtwarzania HOME (folder i pełny HOME z kopią bezpieczeństwa), blokady archiwów przed retencją, rozmiary archiwów, profile i raportowanie.
-- 📋 Opcjonalny automatyczny test odtwarzania: przy zadaniu ręcznym i osobno dla każdego zadania harmonogramu; domyślnie wyłączony, izolowany, z niezależnym wynikiem.
-- 📋 Słownik interpretacji błędów silników i skryptów, czytelne komunikaty, pełne logi techniczne w panelu administratora.
+- ✅ Test odtwarzania: próbka plików z archiwum odtwarzana do osobnego katalogu na dysku kopii, porównywana z listą archiwum, czytana w całości i usuwana; po ręcznej kopii, osobno dla każdego harmonogramu (domyślnie wyłączony) albo na żądanie; wynik w Kondycji repozytoriów i na pulpicie. Dane produkcyjne nie są zmieniane.
+- 🚧 Uruchamianie odtworzonej aplikacji kontenerowej w izolowanej sieci (druga część testu odtwarzania).
+- ✅ Wyjaśnienia błędów: przy nieudanym zadaniu ramka „Co się stało” (przyczyna, wpływ na kopię, co zrobić) dla 22 najczęstszych awarii; nierozpoznany komunikat oznaczony wprost. Pełne logi techniczne w panelu administratora.
+- ✅ Retencja w kalendarzu: kopie roczne oraz wyjątki hostów i kategorii opisane pod kalendarzem.
 - ✅ Role: administrator, operator (kopie i sprawdzenia, bez odtwarzania na produkcji, usuwania i konfiguracji), obserwator (tylko odczyt); uprawnienia sprawdza serwer, panel ukrywa niedostępne strony i przyciski, odmowy trafiają do audytu.
 - ✅ Wyszukiwarka sekcji w nagłówku ze skrótem Ctrl+K
 - 📋 Ochrona Borg append-only, indywidualne poświadczenia hostów, rozdzielenie uprawnień backupu i retencji, zabezpieczenia przed nieautoryzowanym usuwaniem archiwów. To nie jest pełny WORM; ochrona na lokalnym dysku i zwykłym SMB jest ograniczona.

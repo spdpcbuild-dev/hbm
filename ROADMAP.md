@@ -34,8 +34,10 @@ Legend: ✅ done and running in production on the author's homelab · 🚧 in pr
 - ✅ Sign-in with GitHub (OAuth) set up in the panel by an administrator: Client ID and secret entered in My account → OAuth / GitHub, the secret never goes back to the browser or into logs; HBM does not have to be reachable from the internet
 - 📋 Per-host local and SMB backup targets, configurable paths and securely stored credentials; dedicated HBM account recommended.
 - 📋 Complete HOME restore (selected folder or full HOME with safety backup), archive retention locks and sizes, profiles and reporting.
-- 📋 Optional automatic restore testing for manual jobs and independently for each scheduled job; off by default, isolated, separately reported.
-- 📋 Error interpretation catalogue for engines and scripts, clear user messages, full technical log viewer in administrator settings.
+- ✅ Restore test: a sample of files from the archive is restored to a separate folder on the backup disk, compared with the archive listing, read in full and removed; after a manual backup, per schedule (off by default) or on demand; result in Repository health and on the dashboard. Production data is not changed.
+- 🚧 Starting the restored container application in an isolated network (second part of the restore test).
+- ✅ Error explanations: a "What happened" box on failed jobs (cause, effect on the backup, what to do) for the 22 most common failures; unrecognised messages are labelled as such. Full technical logs in the administrator panel.
+- ✅ Retention in the calendar: yearly copies and host / category exceptions described under the calendar.
 - ✅ Roles: administrator, operator (backups and checks, no production restore, deletion or configuration), observer (read-only); permissions enforced by the server, the panel hides pages and buttons a role cannot use, refusals recorded in the audit log.
 - ✅ Section search in the header with the Ctrl+K shortcut
 - 📋 Borg append-only protection with individual host credentials, separation of backup and retention privileges, safeguards against unauthorized archive deletion. Not full WORM; protection for local disks and ordinary SMB shares is limited.
